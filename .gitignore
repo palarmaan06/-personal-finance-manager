@@ -1,0 +1,19 @@
+# Generated user data — don't commit personal financial records
+finance_history.json
+
+# Python cache/bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE folders
+.vscode/
+.idea/
+
+# Virtual environment (if you ever create one)
+venv/
+env/
